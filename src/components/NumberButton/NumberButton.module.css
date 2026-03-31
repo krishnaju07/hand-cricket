@@ -1,0 +1,72 @@
+.btn {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-bright);
+  background: var(--card-bg);
+  color: var(--text-primary);
+  font-size: clamp(1.3rem, 5vw, 1.7rem);
+  font-weight: 800;
+  cursor: pointer;
+  overflow: hidden;
+  transition:
+    background var(--transition),
+    border-color var(--transition),
+    box-shadow var(--transition);
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  letter-spacing: -0.02em;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.07), transparent);
+  border-radius: inherit;
+}
+
+.btn:not(:disabled):hover {
+  background: var(--card-bg-light);
+  border-color: rgba(79,142,247,0.5);
+  box-shadow: 0 6px 20px rgba(79,142,247,0.2);
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.num {
+  position: relative;
+  z-index: 1;
+}
+
+/* Selected (player clicked this number) */
+.selected {
+  background: linear-gradient(135deg, rgba(79,142,247,0.25), rgba(139,92,246,0.2));
+  border-color: rgba(79,142,247,0.7);
+  box-shadow: 0 0 20px rgba(79,142,247,0.3), inset 0 0 15px rgba(79,142,247,0.1);
+}
+
+/* OUT animation */
+.out {
+  background: linear-gradient(135deg, rgba(239,68,68,0.3), rgba(190,18,60,0.25));
+  border-color: rgba(239,68,68,0.7);
+  box-shadow: 0 0 25px rgba(239,68,68,0.4), inset 0 0 15px rgba(239,68,68,0.15);
+  animation: shake 0.4s ease;
+}
+
+.selectedGlow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(79,142,247,0.2), transparent 70%);
+  border-radius: inherit;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60%  { transform: translateX(-5px); }
+  40%, 80%  { transform: translateX(5px); }
+}

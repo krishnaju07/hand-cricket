@@ -1,0 +1,87 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  background: linear-gradient(160deg, #0d1b2e 0%, #1a0a2e 100%);
+  gap: 2rem;
+}
+
+.top { text-align: center; }
+.logo { font-size: 3rem; }
+.title { color: #fff; font-size: 1.4rem; font-weight: 700; margin: 0.5rem 0 0; }
+
+.codeBox {
+  text-align: center;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 1.25rem;
+  padding: 1.5rem 2rem;
+}
+.codeLabel { color: #aaa; font-size: 0.85rem; margin: 0 0 0.75rem; }
+.code {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.4em;
+  color: #ffd200;
+  font-family: monospace;
+}
+.copyBtn {
+  margin-top: 0.75rem;
+  background: rgba(255,210,0,0.15);
+  border: 1px solid #ffd200;
+  border-radius: 0.75rem;
+  color: #ffd200;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.5rem 1.25rem;
+  cursor: pointer;
+}
+
+.waiting { display: flex; gap: 0.5rem; align-items: center; }
+.dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: #4fc3f7;
+}
+
+.players {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.vs {
+  color: #ffd200;
+  font-size: 1.5rem;
+  font-weight: 900;
+}
+.playerCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+.playerEmoji {
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  border: 2px solid rgba(255,255,255,0.2);
+}
+.playerName { color: #fff; font-weight: 700; font-size: 1rem; }
+.playerTeam { font-size: 0.75rem; font-weight: 600; }
+.playerLabel { color: #888; font-size: 0.7rem; }
+
+.cancelBtn {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 0.75rem;
+  color: #aaa;
+  padding: 0.6rem 2rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+}

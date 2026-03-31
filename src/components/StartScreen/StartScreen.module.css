@@ -1,0 +1,228 @@
+.wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  padding: 1.5rem 0;
+}
+
+.card {
+  width: 100%;
+  background: var(--gradient-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  box-shadow: var(--shadow-card);
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.emoji {
+  font-size: 4rem;
+  line-height: 1;
+  margin-bottom: 0.25rem;
+  display: block;
+}
+
+.title {
+  font-size: clamp(2rem, 8vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  background: linear-gradient(135deg, #fff 30%, var(--accent-blue) 70%, var(--accent-purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+/* Section */
+.sectionLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Difficulty */
+.diffRow {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.diffBtn {
+  flex: 1;
+  padding: 0.6rem 0.25rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.04);
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition);
+  white-space: nowrap;
+}
+
+.diffBtn:hover {
+  background: rgba(255,255,255,0.09);
+  color: var(--text-primary);
+  border-color: var(--border-bright);
+}
+
+.diffActive {
+  background: linear-gradient(135deg, rgba(79,142,247,0.2), rgba(139,92,246,0.2));
+  border-color: rgba(79,142,247,0.5);
+  color: var(--text-primary);
+  box-shadow: 0 0 20px rgba(79,142,247,0.2);
+}
+
+/* Play button */
+.playBtn {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius);
+  border: none;
+  background: var(--gradient-btn-blue);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  box-shadow: 0 8px 30px rgba(79,142,247,0.4);
+  transition: box-shadow var(--transition);
+  letter-spacing: 0.01em;
+}
+
+.playBtn:hover {
+  box-shadow: 0 12px 40px rgba(79,142,247,0.55);
+}
+
+.playArrow {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+/* How to play */
+.howTo {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+}
+
+.howToTitle {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.rules {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.rule {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.ruleIcon {
+  flex-shrink: 0;
+  font-size: 1rem;
+}
+
+/* Match history */
+.historySection {
+  display: flex;
+  flex-direction: column;
+}
+
+.historyList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.historyItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  background: rgba(255,255,255,0.03);
+  border-radius: var(--radius-xs);
+  font-size: 0.82rem;
+}
+
+.historyScore {
+  flex: 1;
+  color: var(--text-secondary);
+}
+
+.historyDate {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.win {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--success);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.loss {
+  composes: win;
+  background: var(--danger);
+}
+
+.tie {
+  composes: win;
+  background: var(--warning);
+  color: #000;
+}
+
+@media (min-width: 600px) {
+  .card {
+    padding: 2.5rem 2rem;
+  }
+}

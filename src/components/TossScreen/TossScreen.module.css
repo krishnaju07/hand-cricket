@@ -1,0 +1,49 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 3rem;
+  background: linear-gradient(160deg, #0d1b2e 0%, #1a0a2e 100%);
+}
+
+.players { display: flex; align-items: center; gap: 2rem; }
+.vs { color: #ffd200; font-size: 1.5rem; font-weight: 900; }
+
+.badge { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; }
+.badgeEmoji {
+  width: 72px; height: 72px;
+  border-radius: 50%;
+  border: 2px solid;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2.2rem;
+}
+.badgeName { color: #fff; font-weight: 700; font-size: 0.95rem; }
+.badgeTeam { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+
+.center { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.coin { font-size: 5rem; display: block; }
+.title { color: #fff; font-size: 1.6rem; font-weight: 800; margin: 0; }
+
+.flipBtn {
+  padding: 0.875rem 2.5rem;
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+  border: none; border-radius: 1rem;
+  color: #1a0a2e; font-size: 1.1rem; font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+.flipBtn:hover { transform: translateY(-2px); }
+
+.waiting { color: #aaa; font-size: 1rem; }
+
+.announce {
+  display: flex; flex-direction: column;
+  align-items: center; gap: 1rem;
+  text-align: center;
+  padding: 2rem;
+}
+.announceBat { font-size: 5rem; }
+.announceTitle { color: #ffd200; font-size: 2rem; font-weight: 900; margin: 0; }
+.announceSub { color: #aaa; font-size: 1rem; margin: 0; }
